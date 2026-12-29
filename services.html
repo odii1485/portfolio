@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -13,154 +13,473 @@
   <meta property="og:url" content="https://odii1485.github.io/portfolio/services.html">
   <meta property="og:title" content="QA expertise | Rahul Odedra">
   <meta property="og:description" content="How Rahul Odedra tests Salesforce, Shopify, AI agents and enterprise integrations, from requirements to release decisions.">
-  <meta property="og:image" content="https://odii1485.github.io/portfolio/rahul-portfolio.png">
+  <meta property="og:image" content="https://odii1485.github.io/portfolio/rahul-portfolio.png?v=3">
   <meta property="og:image:alt" content="Rahul Odedra, Consultant QA Engineer at Astound Digital">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://odii1485.github.io/portfolio/rahul-portfolio.png">
-  
-  <link rel="stylesheet" href="portfolio.css">
-  <script src="portfolio.js" defer></script>
+  <meta name="twitter:image" content="https://odii1485.github.io/portfolio/rahul-portfolio.png?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap"><link rel="stylesheet" href="portfolio.css?v=3">
+  <script src="portfolio.js?v=3" defer></script>
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="mast">
-    <div class="wrap mast-inner">
-      <a class="brand" href="index.html" aria-label="Rahul Odedra home"><span aria-hidden="true">RO</span>Rahul Odedra<b>.</b></a>
-      <nav id="nav" aria-label="Main">
-        <a href="index.html#work">Work</a>
-        <a href="#services-hero" aria-current="page">Expertise</a>
-        <a href="index.html#journey">Experience</a>
-        <a href="index.html#certifications">Credentials</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
-      <a class="book" href="https://calendly.com/rahulodedra1485/30min" target="_blank" rel="noopener">Book a call <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-      <button hidden id="toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
-    </div>
-  </header>
-  <main id="main">
+<body class="page-services">
+
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <nav id="navbar" aria-label="Site">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo" data-cursor="hover" aria-label="Rahul Odedra home">
+                <span class="logo-mark">RO</span>
+                <span class="logo-text">Rahul Odedra<em>.</em></span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <button type="button" class="nav-close" id="nav-close" aria-label="Close menu" aria-hidden="true">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </button>
+                <nav class="card-nav" aria-label="Primary">
+                    <span class="card-nav-flow" aria-hidden="true"></span>
+                    <a href="index.html" class="card-nav-link" data-cursor="hover">Home</a>
+                    <a href="#services-hero" class="card-nav-link" data-cursor="hover">Overview</a>
+                    <a href="#services-process" class="card-nav-link" data-cursor="hover">Process</a>
+                    <a href="index.html#work" class="card-nav-link" data-cursor="hover">Work</a>
+                    <a href="https://calendly.com/rahulodedra1485/30min" class="card-nav-link card-nav-cta nav-cta fluid-glass" data-cursor="hover" rel="noopener" target="_blank">Book a Call</a>
+                </nav>
+            </div>
+        </div>
+    </nav>
+
     <section id="services-hero">
-      <div class="wrap block">
-        <a href="index.html#skills" class="text-link">← Back to portfolio</a>
-        <h1>QA <em>expertise.</em></h1>
-        <p class="lead">From checkout rules to AI conversations, I test the decisions a system makes and what customers see as a result.</p>
-        <div class="directory">
-          <a href="#salesforce-b2b-commerce-qa"><b>01</b> Salesforce B2B Commerce <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
-          <a href="#salesforce-commerce-cloud-qa"><b>02</b> Salesforce Commerce Cloud <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
-          <a href="#data-cloud-ai-validation"><b>03</b> Data Cloud &amp; AI evaluation <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
-          <a href="#shopify-quality-engineering"><b>04</b> Shopify quality engineering <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
-          <a href="#test-automation-frameworks"><b>05</b> Automation &amp; performance <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
-          <a href="#qa-strategy-team-leadership"><b>06</b> QA strategy &amp; team leadership <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
-          <a href="#api-database-validation"><b>07</b> API &amp; database validation <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
-          <a href="#services-process">How I work <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+        <div class="rb-bg-layer" data-rb-prism data-animation="hover" data-glow="0.92" data-scale="3.1" data-bloom="0.88" aria-hidden="true"></div>
+        <div class="services-hero-mesh" aria-hidden="true"></div>
+        <div class="rb-content-scrim rb-content-scrim--services-hero" aria-hidden="true"></div>
+
+        <div class="container relative-z">
+            <div class="services-hero-inner rb-readability-glass rb-readability-glass--heavy">
+                <p class="eyebrow reveal"><a href="index.html" class="back-link" data-cursor="hover">← Back to home</a></p>
+
+                <div class="services-hero-meta reveal">
+                    <span class="services-hero-pill glass">Consultant QA Engineer</span>
+                    <span class="services-hero-pill glass">Astound Digital</span>
+                    <span class="services-hero-pill glass">Ahmedabad, India</span>
+                </div>
+
+                <h1 class="big-heading reveal services-h1 light">Areas of <em>expertise.</em></h1>
+                <p class="services-intro reveal">How I plan tests, investigate failures and assess release readiness across Salesforce, Shopify and connected systems.</p>
+
+                <div class="services-quick-links reveal">
+                    <a href="#salesforce-b2b-commerce-qa" data-cursor="hover">B2B Commerce</a>
+                    <a href="#salesforce-commerce-cloud-qa" data-cursor="hover">SFCC</a>
+                    <a href="#data-cloud-ai-validation" data-cursor="hover">Data &amp; AI</a>
+                    <a href="#shopify-quality-engineering" data-cursor="hover">Shopify</a>
+                    <a href="#test-automation-frameworks" data-cursor="hover">Automation</a>
+                    <a href="#qa-strategy-team-leadership" data-cursor="hover">Test strategy</a>
+                    <a href="#api-database-validation" data-cursor="hover">APIs &amp; data</a>
+                </div>
+
+                <a href="#salesforce-b2b-commerce-qa" class="services-scroll-cue reveal" data-cursor="hover">
+                    <span>Explore my work</span>
+                    <span class="services-scroll-arrow">
+                        <svg width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M7 1V13M7 13L1 7M7 13L13 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                    </span>
+                </a>
+            </div>
         </div>
-      </div>
     </section>
-    <section class="wrap split specialty" id="salesforce-b2b-commerce-qa">
-      <div>
-        <p class="eyebrow">Practice area 01</p>
-        <h2>Salesforce B2B Commerce</h2>
-        <a href="index.html#dealer-portal" class="text-link">Dealer portal case study <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-      </div>
-      <div>
-        <p>Can the right dealer buy the right product at the agreed price? I check account access, catalog visibility, pricing rules and shipping restrictions together.</p>
-        <p>I follow an order through the ERP system and back into Salesforce, checking what the dealer sees after shipment. For warranty claims, I trace registrations and credits across the same systems.</p>
-        <p class="tools">B2B Commerce · Experience Cloud · Manufacturing Cloud · ERP</p>
-      </div>
-    </section>
-    <section class="wrap split specialty" id="salesforce-commerce-cloud-qa">
-      <div>
-        <p class="eyebrow">Practice area 02</p>
-        <h2>Salesforce Commerce Cloud</h2>
-        
-      </div>
-      <div>
-        <p>A shared storefront change can work in one market and break checkout in another. I build a regression suite around the behaviors all sites share, then add cases for each market.</p>
-        <p>I test currency, tax, promotions and returns across locales. When an order is canceled, I check that loyalty points and account balances return to the expected values.</p>
-        <p class="tools">SFCC · Business Manager · Zephyr · Cross-browser testing</p>
-      </div>
-    </section>
-    <section class="wrap split specialty" id="data-cloud-ai-validation">
-      <div>
-        <p class="eyebrow">Practice area 03</p>
-        <h2>Data Cloud &amp; AI evaluation</h2>
-        
-      </div>
-      <div>
-        <p>I compare source records with Salesforce Data Cloud outputs using SQL, then check whether the right records reach downstream segments.</p>
-        <p>For Agentforce, I test entire conversations. I compare replies with reference answers and use a second model to evaluate accuracy and safety when several phrasings could be correct.</p>
-        <p class="tools">Salesforce Data Cloud · Agentforce · SQL · Python</p>
-      </div>
-    </section>
-    <section class="wrap split specialty" id="shopify-quality-engineering">
-      <div>
-        <p class="eyebrow">Practice area 04</p>
-        <h2>Shopify quality engineering</h2>
-        <a href="index.html#shopify" class="text-link">Shopify releases case study <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-      </div>
-      <div>
-        <p>I follow the customer from product discovery to checkout across mobile and desktop. I test variants, discounts, payment options and custom checkout extensions.</p>
-        <p>When an issue appears in only one environment, I compare theme settings and configuration before escalating a code defect. For A/B tests I check that both variants support the complete purchase journey.</p>
-        <p class="tools">Shopify · Theme configuration · Checkout extensions · A/B testing</p>
-      </div>
-    </section>
-    <section class="wrap split specialty" id="test-automation-frameworks">
-      <div>
-        <p class="eyebrow">Practice area 05</p>
-        <h2>Automation &amp; performance</h2>
-        <a href="index.html#performance" class="text-link">Performance testing case study <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-      </div>
-      <div>
-        <p>I choose regression tests around costly failures and repeatable business rules. In Salesforce, I helped design a framework that flags which tests need attention when a field changes.</p>
-        <p>For performance testing, I turn recorded browser journeys into JMeter test plans and compare throughput, errors and tail latency between builds. I use Lighthouse to check the customer experience on mobile and desktop.</p>
-        <p class="tools">Playwright · Robot Framework · Pabot · Apache JMeter · Lighthouse</p>
-      </div>
-    </section>
-    <section class="wrap split specialty" id="qa-strategy-team-leadership">
-      <div>
-        <p class="eyebrow">Practice area 06</p>
-        <h2>QA strategy &amp; team leadership</h2>
-        
-      </div>
-      <div>
-        <p>Before a sprint, I work with analysts and developers to turn ambiguous requirements into testable acceptance criteria. I prioritize coverage by customer impact and integration risk.</p>
-        <p>I mentor QA engineers, review defects with developers and prepare walkthroughs for business testers. Before release, I summarize the coverage, unresolved defects and risks behind my recommendation.</p>
-        <p class="tools">Test strategy · Risk assessment · Acceptance testing · Mentoring</p>
-      </div>
-    </section>
-    <section class="wrap split specialty" id="api-database-validation">
-      <div>
-        <p class="eyebrow">Practice area 07</p>
-        <h2>API &amp; database validation</h2>
-        
-      </div>
-      <div>
-        <p>A successful API response can still leave the wrong price or status in a connected system. I compare the request, response, stored record and customer-facing result.</p>
-        <p>I test invalid inputs, retries and permission boundaries. When records diverge, I document the first point of disagreement so developers can reproduce the issue.</p>
-        <p class="tools">REST APIs · Postman · SQL · Integration testing</p>
-      </div>
-    </section>
-    <section class="band" id="services-process">
-      <div class="wrap block split">
-        <div>
-          <p class="eyebrow">Process</p><h2>How I <em>work.</em></h2>
-          <div class="actions"><a class="btn" href="index.html#contact">Get in touch <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+
+    <section id="salesforce-b2b-commerce-qa" class="service-detail" data-color="cyan">
+        <div class="service-hero-art reveal" style="--art-src: url('assets/services/b2b-commerce.jpg');" aria-hidden="true">
+            <img class="service-hero-art__img" src="assets/services/b2b-commerce.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+            <span class="service-hero-art__sheen" aria-hidden="true"></span>
+            <span class="service-hero-art__num" aria-hidden="true">01</span>
         </div>
-        <div class="timeline">
-          <article><h3>Identify risks</h3><p>Map the customer journey and agree on which failures would block a release.</p></article>
-          <article><h3>Design coverage</h3><p>Write scenarios, choose test data and decide which checks need automation.</p></article>
-          <article><h3>Test and investigate</h3><p>Run the tests, explore edge cases and isolate defects with reproducible evidence.</p></article>
-          <article><h3>Review the release</h3><p>Share the results, demonstrate the user journey and explain any remaining risk.</p></article>
-        </div>
-      </div>
+        <div class="container">
+            <div class="service-icon-block reveal" data-cursor="hover" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 32 32">
+                    <path d="M4 28V11l8-6 8 6v17"></path>
+                    <path d="M11 28V19h6v9"></path>
+                    <path d="M20 15h8v13h-8"></path>
+                    <path d="M23 19h2M23 23h2"></path>
+                    <circle cx="14" cy="13" r="1.4" fill="currentColor"></circle>
+                </svg>
+            </div>
+            <div class="service-header reveal">
+                <span class="service-num">01</span>
+                </div>
+            <h2 class="service-title reveal">Salesforce B2B Commerce</h2>
+            <p class="service-lede reveal">I test dealer access, negotiated pricing and order status across Salesforce and the systems behind it.</p>
+
+            <div class="service-grid">
+                <div class="service-block reveal">
+                    <h3>What I check</h3>
+                    <ul><li>Which products a dealer can see</li><li>Which price applies when rules overlap</li><li>What happens when one cart item is invalid</li></ul>
+                </div>
+
+                <div class="service-block reveal">
+                    <h3>How I work</h3>
+                    <ol class="service-steps"><li>Set up accounts with different permissions.</li><li>Compare storefront prices with ERP results.</li><li>Follow orders through fulfillment and warranty registration.</li></ol>
+                </div>
+            </div>
+
+            <div class="service-tools reveal">
+                <h4>Tools and methods</h4>
+                <div class="service-tool-pills"><span>B2B Commerce</span><span>Experience Cloud</span><span>Manufacturing Cloud</span><span>ERP</span></div>
+            </div>
+
+            </div>
     </section>
-  </main>
-  <footer class="wrap foot">
-    <span>© 2026 Rahul Odedra</span>
-    <a href="https://www.linkedin.com/in/rahul-odedra-48405817a/" rel="noopener" target="_blank">LinkedIn <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-    <a href="Rahul_odedra_QA.pdf" download>Résumé <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
-    <a href="#top" class="back">Back to top <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
-  </footer>
-</body>
+
+    <section id="salesforce-commerce-cloud-qa" class="service-detail alt" data-color="pink">
+        <div class="service-hero-art reveal" style="--art-src: url('assets/services/sfcc-commerce.jpg');" aria-hidden="true">
+            <img class="service-hero-art__img" src="assets/services/sfcc-commerce.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+            <span class="service-hero-art__sheen" aria-hidden="true"></span>
+            <span class="service-hero-art__num" aria-hidden="true">02</span>
+        </div>
+        <div class="container">
+            <div class="service-icon-block reveal" data-cursor="hover" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 32 32">
+                    <path d="M4 6h24v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V6Z"></path>
+                    <path d="M6 16v12h20V16"></path>
+                    <path d="M14 28v-7h4v7"></path>
+                    <path d="M9 6V3M16 6V3M23 6V3"></path>
+                </svg>
+            </div>
+            <div class="service-header reveal">
+                <span class="service-num">02</span>
+            </div>
+            <h2 class="service-title reveal">Salesforce Commerce Cloud</h2>
+            <p class="service-lede reveal">I test what a shared storefront change means for each brand, country and currency.</p>
+
+            <div class="service-grid">
+                <div class="service-block reveal">
+                    <h3>What I check</h3>
+                    <ul><li>Local taxes and checkout totals</li><li>Promotions and loyalty points</li><li>Order cancellations and refunds</li></ul>
+                </div>
+
+                <div class="service-block reveal">
+                    <h3>How I work</h3>
+                    <ol class="service-steps"><li>Identify the flows shared by every storefront.</li><li>Add test data for market-specific rules.</li><li>Run regression tests on mobile and desktop.</li></ol>
+                </div>
+            </div>
+
+            <div class="service-tools reveal">
+                <h4>Tools and methods</h4>
+                <div class="service-tool-pills"><span>Salesforce Commerce Cloud</span><span>Business Manager</span><span>Zephyr</span></div>
+            </div>
+
+            </div>
+    </section>
+
+    <section id="data-cloud-ai-validation" class="service-detail" data-color="purple">
+        <div class="service-hero-art reveal" style="--art-src: url('assets/services/data-cloud.jpg');" aria-hidden="true">
+            <img class="service-hero-art__img" src="assets/services/data-cloud.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+            <span class="service-hero-art__sheen" aria-hidden="true"></span>
+            <span class="service-hero-art__num" aria-hidden="true">03</span>
+        </div>
+        <div class="container">
+            <div class="service-icon-block reveal" data-cursor="hover" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 32 32">
+                    <path d="M22 23a6 6 0 0 0-1.2-11.88A8 8 0 0 0 5 14a5 5 0 0 0 .5 10H22Z"></path>
+                    <circle cx="12" cy="15" r="1" fill="currentColor"></circle>
+                    <circle cx="16" cy="18" r="1" fill="currentColor"></circle>
+                    <circle cx="20" cy="15" r="1" fill="currentColor"></circle>
+                    <circle cx="14" cy="21" r="1" fill="currentColor"></circle>
+                    <circle cx="18" cy="21" r="1" fill="currentColor"></circle>
+                </svg>
+            </div>
+            <div class="service-header reveal">
+                <span class="service-num">03</span>
+            </div>
+            <h2 class="service-title reveal">Data Cloud &amp; AI evaluation</h2>
+            <p class="service-lede reveal">I check data as it moves between systems and test how AI agents use information in a conversation.</p>
+
+            <div class="service-grid">
+                <div class="service-block reveal">
+                    <h3>What I check</h3>
+                    <ul><li>Customer records and segment membership</li><li>Agent responses across multiple turns</li><li>Accuracy and safety when wording varies</li></ul>
+                </div>
+
+                <div class="service-block reveal">
+                    <h3>How I work</h3>
+                    <ol class="service-steps"><li>Compare Salesforce data with source records using SQL.</li><li>Test conversations against reference answers.</li><li>Use a second model to help evaluate different valid phrasings.</li></ol>
+                </div>
+            </div>
+
+            <div class="service-tools reveal">
+                <h4>Tools and methods</h4>
+                <div class="service-tool-pills"><span>Data Cloud</span><span>Agentforce</span><span>SQL</span><span>Python</span></div>
+            </div>
+
+            </div>
+    </section>
+
+    <section id="shopify-quality-engineering" class="service-detail alt" data-color="green">
+        <div class="service-hero-art reveal" style="--art-src: url('assets/services/shopify.jpg');" aria-hidden="true">
+            <img class="service-hero-art__img" src="assets/services/shopify.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+            <span class="service-hero-art__sheen" aria-hidden="true"></span>
+            <span class="service-hero-art__num" aria-hidden="true">04</span>
+        </div>
+        <div class="container">
+            <div class="service-icon-block reveal" data-cursor="hover" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 32 32">
+                    <path d="M6 10h20l-2 18H8L6 10Z"></path>
+                    <path d="M11 10V7a5 5 0 0 1 10 0v3"></path>
+                    <path d="M12 19l3 3 5-6"></path>
+                </svg>
+            </div>
+            <div class="service-header reveal">
+                <span class="service-num">04</span>
+            </div>
+            <h2 class="service-title reveal">Shopify checkout</h2>
+            <p class="service-lede reveal">I test each step a shopper takes from product selection to payment, including changes made by themes and apps.</p>
+
+            <div class="service-grid">
+                <div class="service-block reveal">
+                    <h3>What I check</h3>
+                    <ul><li>Product variants and discounts</li><li>Cart behavior across devices</li><li>Custom checkout extensions</li></ul>
+                </div>
+
+                <div class="service-block reveal">
+                    <h3>How I work</h3>
+                    <ol class="service-steps"><li>Reproduce the issue across theme configurations.</li><li>Compare checkout variants in an A/B test.</li><li>Review defects with the client before sign-off.</li></ol>
+                </div>
+            </div>
+
+            <div class="service-tools reveal">
+                <h4>Tools and methods</h4>
+                <div class="service-tool-pills"><span>Shopify</span><span>Mobile testing</span><span>A/B testing</span></div>
+            </div>
+
+            </div>
+    </section>
+
+    <section id="test-automation-frameworks" class="service-detail" data-color="amber">
+        <div class="service-hero-art reveal" style="--art-src: url('assets/services/automation.jpg');" aria-hidden="true">
+            <img class="service-hero-art__img" src="assets/services/automation.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+            <span class="service-hero-art__sheen" aria-hidden="true"></span>
+            <span class="service-hero-art__num" aria-hidden="true">05</span>
+        </div>
+        <div class="container">
+            <div class="service-icon-block reveal" data-cursor="hover" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 32 32">
+                    <rect x="6" y="11" width="20" height="16" rx="3"></rect>
+                    <circle cx="12" cy="18" r="1.5" fill="currentColor"></circle>
+                    <circle cx="20" cy="18" r="1.5" fill="currentColor"></circle>
+                    <path d="M12 23h8"></path>
+                    <path d="M16 5v6"></path>
+                    <circle cx="16" cy="5" r="1.5" fill="currentColor"></circle>
+                    <path d="M2 17v4M30 17v4"></path>
+                </svg>
+            </div>
+            <div class="service-header reveal">
+                <span class="service-num">05</span>
+            </div>
+            <h2 class="service-title reveal">Automation &amp; performance</h2>
+            <p class="service-lede reveal">I automate repeatable checks and use browser journeys to create load tests the team can run again after a release.</p>
+
+            <div class="service-grid">
+                <div class="service-block reveal">
+                    <h3>What I check</h3>
+                    <ul><li>Regression tests affected by Salesforce changes</li><li>Throughput and response times under load</li><li>Test coverage for Jira requirements</li></ul>
+                </div>
+
+                <div class="service-block reveal">
+                    <h3>How I work</h3>
+                    <ol class="service-steps"><li>Link field changes to affected test cases.</li><li>Convert Playwright journeys into JMeter test plans.</li><li>Compare response times across builds.</li></ol>
+                </div>
+            </div>
+
+            <div class="service-tools reveal">
+                <h4>Tools and methods</h4>
+                <div class="service-tool-pills"><span>Playwright</span><span>Robot Framework</span><span>Pabot</span><span>JMeter</span><span>Lighthouse</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="qa-strategy-team-leadership" class="service-detail alt" data-color="violet">
+        <div class="service-hero-art reveal" style="--art-src: url('assets/services/leadership.jpg');" aria-hidden="true">
+            <img class="service-hero-art__img" src="assets/services/leadership.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+            <span class="service-hero-art__sheen" aria-hidden="true"></span>
+            <span class="service-hero-art__num" aria-hidden="true">06</span>
+        </div>
+        <div class="container">
+            <div class="service-icon-block reveal" data-cursor="hover" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="12"></circle>
+                    <circle cx="16" cy="16" r="7"></circle>
+                    <circle cx="16" cy="16" r="2.5" fill="currentColor"></circle>
+                    <path d="M22 10l5-5M27 5h-3M27 5v3"></path>
+                </svg>
+            </div>
+            <div class="service-header reveal">
+                <span class="service-num">06</span>
+            </div>
+            <h2 class="service-title reveal">Test strategy &amp; mentoring</h2>
+            <p class="service-lede reveal">I help teams decide what to test first and explain how unresolved defects could affect the release.</p>
+
+            <div class="service-grid">
+                <div class="service-block reveal">
+                    <h3>What I check</h3>
+                    <ul><li>Acceptance criteria and coverage gaps</li><li>Defect priorities and business risk</li><li>Readiness for user acceptance testing</li></ul>
+                </div>
+
+                <div class="service-block reveal">
+                    <h3>How I work</h3>
+                    <ol class="service-steps"><li>Review requirements with analysts and developers.</li><li>Walk new testers through complex workflows.</li><li>Share test evidence and remaining risks with stakeholders.</li></ol>
+                </div>
+            </div>
+
+            <div class="service-tools reveal">
+                <h4>Tools and methods</h4>
+                <div class="service-tool-pills"><span>Jira</span><span>Confluence</span><span>Zephyr</span><span>Acceptance testing</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="api-database-validation" class="service-detail" data-color="cyan2">
+        <div class="service-hero-art reveal" style="--art-src: url('assets/services/api-database.jpg');" aria-hidden="true">
+            <img class="service-hero-art__img" src="assets/services/api-database.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+            <span class="service-hero-art__sheen" aria-hidden="true"></span>
+            <span class="service-hero-art__num" aria-hidden="true">07</span>
+        </div>
+        <div class="container">
+            <div class="service-icon-block reveal" data-cursor="hover" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 32 32">
+                    <ellipse cx="10" cy="8" rx="6" ry="2.5"></ellipse>
+                    <path d="M4 8v16c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5V8"></path>
+                    <path d="M4 16c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5"></path>
+                    <path d="M19 13h9M28 13l-3-3M28 13l-3 3"></path>
+                    <path d="M28 22h-9M19 22l3-3M19 22l3 3"></path>
+                </svg>
+            </div>
+            <div class="service-header reveal">
+                <span class="service-num">07</span>
+            </div>
+            <h2 class="service-title reveal">API &amp; database testing</h2>
+            <p class="service-lede reveal">I follow transactions from an API request to the saved record and the result a customer sees.</p>
+
+            <div class="service-grid">
+                <div class="service-block reveal">
+                    <h3>What I check</h3>
+                    <ul><li>Response data and permissions</li><li>Record consistency across systems</li><li>Invalid input and retry behavior</li></ul>
+                </div>
+
+                <div class="service-block reveal">
+                    <h3>How I work</h3>
+                    <ol class="service-steps"><li>Send requests with valid and invalid data.</li><li>Compare API results with stored records using SQL.</li><li>Document where the first mismatch occurs.</li></ol>
+                </div>
+            </div>
+
+            <div class="service-tools reveal">
+                <h4>Tools and methods</h4>
+                <div class="service-tool-pills"><span>Postman</span><span>REST APIs</span><span>SQL</span><span>Python</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services-process">
+        <div class="rb-bg-layer" data-rb-line-waves data-variant="cool" aria-hidden="true"></div>
+        <div class="rb-content-scrim" aria-hidden="true"></div>
+        <div class="container relative-z">
+            <div class="section-top services-process-top reveal">
+                <p class="eyebrow reveal">Process</p>
+                <h2 class="big-heading reveal">How I <em>work.</em></h2>
+                </div>
+
+            <div class="process-grid">
+                <article class="process-card glass reveal" data-cursor="hover">
+                    <span class="process-num">01</span>
+                    <div class="process-icon">
+                        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 28 28">
+                            <circle cx="12" cy="12" r="7"></circle>
+                            <path d="M22 22l-4.5-4.5"></path>
+                        </svg>
+                    </div>
+                    <h3>Discover</h3>
+                    <p>Map the customer journey and identify failures that would block a release.</p>
+                </article>
+
+                <article class="process-card glass reveal" data-cursor="hover">
+                    <span class="process-num">02</span>
+                    <div class="process-icon">
+                        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 28 28">
+                            <path d="M19 4l5 5L9 24H4v-5L19 4Z"></path>
+                            <path d="M16 7l5 5"></path>
+                        </svg>
+                    </div>
+                    <h3>Design</h3>
+                    <p>Select test data and prioritize the scenarios most likely to affect customers.</p>
+                </article>
+
+                <article class="process-card glass reveal" data-cursor="hover">
+                    <span class="process-num">03</span>
+                    <div class="process-icon">
+                        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 28 28">
+                            <path d="M14 2L4 16h9l-1 10 11-14h-9l1-10Z"></path>
+                        </svg>
+                    </div>
+                    <h3>Execute</h3>
+                    <p>Run automated and exploratory tests. Trace each failure to the first step where the actual result differs from the expected one.</p>
+                </article>
+
+                <article class="process-card glass reveal" data-cursor="hover">
+                    <span class="process-num">04</span>
+                    <div class="process-icon">
+                        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 28 28">
+                            <path d="M14 2l11 5v8c0 7-5 11-11 13C8 26 3 22 3 15V7l11-5Z"></path>
+                            <path d="M9 14l4 4 7-7"></path>
+                        </svg>
+                    </div>
+                    <h3>Deliver</h3>
+                    <p>Share evidence, unresolved defects and a release recommendation.</p>
+                </article>
+            </div>
+
+            </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <p class="footer-logo">Rahul<em>.</em></p>
+                    <p class="footer-tag">Consultant QA Engineer · Astound Digital</p>
+                    <p class="footer-bio">I test Salesforce and Shopify releases, build automated checks and evaluate AI agents. Based in Ahmedabad, India.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Explore</h5>
+                    <a href="index.html#about" data-cursor="hover">About</a>
+                    <a href="index.html#skills" data-cursor="hover">Skills</a>
+                    <a href="index.html#journey" data-cursor="hover">Journey</a>
+                    <a href="index.html#work" data-cursor="hover">Selected Work</a>
+                    <a href="services.html" data-cursor="hover">Expertise</a>
+                </div>
+
+                <div class="footer-col">
+                    <h5>More</h5>
+                    <a href="index.html#certifications" data-cursor="hover">Certifications</a>
+                    <a href="https://calendly.com/rahulodedra1485/30min" data-cursor="hover" rel="noopener" target="_blank">Book a Call</a>
+                    <a href="index.html#contact" data-cursor="hover">Contact</a>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Connect</h5>
+                    <a href="mailto:rahulodedra1485@gmail.com" data-cursor="hover">rahulodedra1485@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/rahul-odedra-48405817a/" target="_blank" rel="noopener noreferrer" data-cursor="hover">LinkedIn</a>
+                    <a href="Rahul_odedra_QA.pdf?v=3" download="Rahul_odedra_QA.pdf" data-cursor="hover">Download résumé (PDF)</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 Rahul Odedra. All rights reserved.</p>
+                </div>
+        </div>
+    </footer>
+
+    </body>
 </html>
